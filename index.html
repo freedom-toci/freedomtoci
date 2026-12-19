@@ -255,12 +255,31 @@ body>footer{padding-right:80px}
  @keyframes ringReveal{from{opacity:.35;transform:scale(1.05)}to{opacity:1;transform:scale(1)}}
  }
 }
-</style></head><body><header><nav><a class="brand" href="#uvod">FREEDOM<span>_</span>TOCI</a><button id="toggle-nav" type="button" aria-expanded="false" aria-controls="main-links">Menu <span aria-hidden="true"></span></button><div class="links" id="main-links"><a href="#omne">O mně</a><a href="#tvorba">Tvorba</a><a href="#videa">Videa</a><a href="#kontakt">Kontakt</a></div></nav><div id="reading" aria-hidden="true"></div></header><main><div class="hero" id="uvod"><div class="hero-slides" aria-hidden="true"><div class="hero-slide active" data-photo="moto-42.webp" style="background-image:url('moto-42.webp');--focus:57%"></div>
+</style><link rel="icon" type="image/svg+xml" href="ft-signature.svg">
+<style>
+body>header nav{padding-block:5px}
+body>header .brand img,.foot img,.signature{display:block;width:auto;object-fit:contain}
+body>header .brand img{height:60px}
+.foot{align-items:center}
+.foot img{height:52px}
+#uvod .signature{height:clamp(62px,6.6vw,92px);margin-bottom:18px}
+#uvod h1{margin-top:0}
+@media(max-width:820px){
+ body>header nav.compact-nav{padding-block:4px}
+ body>header .brand img{height:51px}
+ #uvod .signature{height:54px;margin-bottom:12px}
+ .foot{justify-items:start}
+}
+@media(prefers-reduced-motion:no-preference){
+ .signature{animation:ftWord .68s ease-out both}
+ #uvod h1 em{animation-delay:.2s}
+}
+</style></head><body><header><nav><a class="brand" href="#uvod"><img src="FREEDOM_TOCI.png" width="1024" height="448" alt="FREEDOM_TOCI – Úvod"></a><button id="toggle-nav" type="button" aria-expanded="false" aria-controls="main-links">Menu <span aria-hidden="true"></span></button><div class="links" id="main-links"><a href="#omne">O mně</a><a href="#tvorba">Tvorba</a><a href="#videa">Videa</a><a href="#kontakt">Kontakt</a></div></nav><div id="reading" aria-hidden="true"></div></header><main><div class="hero" id="uvod"><div class="hero-slides" aria-hidden="true"><div class="hero-slide active" data-photo="moto-42.webp" style="background-image:url('moto-42.webp');--focus:57%"></div>
 <div class="hero-slide" data-photo="ft-p27.jpg" style="--focus:18%"></div>
 <div class="hero-slide" data-photo="ft-p16.jpg" style="--focus:12%"></div>
 <div class="hero-slide" data-photo="ft-p33.jpg" style="--focus:53%"></div>
 <div class="hero-slide" data-photo="ft-p23.jpg" style="--focus:9%"></div>
-<div class="hero-slide" data-photo="ft-p12.jpg" style="--focus:23%"></div></div><div class="wrap"><h1><em>EMOCE.</em><br><span>POHYB.</span> <span>AKCE.</span></h1><div class="eyebrow">VIDEO • EDIT • <span>iPHONE PHOTOGRAPHY</span></div><div class="buttons"><a class="btn primary" href="#tvorba">Prozkoumat tvorbu</a><a class="btn" href="#kontakt">Kontakt</a></div></div><a class="down" href="#omne" aria-label="Přejít na O mně">↓</a><button type="button" class="motion" aria-label="Pozastavit střídání fotek" hidden>Ⅱ</button></div><section class="about" id="omne"><div class="wrap duo"><img decoding="async" data-original="ft-p4.jpg" src="ft-p4.webp" alt="Při focení motorek na okruhu" loading="lazy"><div><div class="eyebrow">O mně</div><h2>Tvořím pro radost.</h2><p>Jmenuji se Tomáš a ve volném čase se věnuji natáčení, střihu videí a fotografování. Inspiraci nacházím především ve svých zálibách – motorkách, potápění a vojenském prostředí.</p>
+<div class="hero-slide" data-photo="ft-p12.jpg" style="--focus:23%"></div></div><div class="wrap"><img class="signature" src="FREEDOM_TOCI.png" width="1024" height="448" alt="FREEDOM_TOCI"><h1><em>EMOCE.</em><br><span>POHYB.</span> <span>AKCE.</span></h1><div class="eyebrow">VIDEO • EDIT • <span>iPHONE PHOTOGRAPHY</span></div><div class="buttons"><a class="btn primary" href="#tvorba">Prozkoumat tvorbu</a><a class="btn" href="#kontakt">Kontakt</a></div></div><a class="down" href="#omne" aria-label="Přejít na O mně">↓</a><button type="button" class="motion" aria-label="Pozastavit střídání fotek" hidden>Ⅱ</button></div><section class="about" id="omne"><div class="wrap duo"><img decoding="async" data-original="ft-p4.jpg" src="ft-p4.webp" alt="Při focení motorek na okruhu" loading="lazy"><div><div class="eyebrow">O mně</div><h2>Tvořím pro radost.</h2><p>Jmenuji se Tomáš a ve volném čase se věnuji natáčení, střihu videí a fotografování. Inspiraci nacházím především ve svých zálibách – motorkách, potápění a vojenském prostředí.</p>
 <p>Již několik let se také podílím na správě sociálních sítí 31. pluku radiační, chemické a biologické ochrany v Liberci, kde zachycuji výcvik i každodenní život vojáků.</p>
 <p>Každým projektem se snažím posouvat dál, učit se novým věcem a zachycovat okamžiky, které mají svůj příběh.</p>
 <p><strong>Dělám to především proto, že mě to baví.</strong></p></div></div></section>
@@ -287,7 +306,7 @@ body>footer{padding-right:80px}
 <div class="reach">
 <a href="mailto:drat29@seznam.cz"><small>E-mail</small>drat29@seznam.cz</a>
 <a href="https://www.instagram.com/freedom_toci/" target="_blank" rel="noopener noreferrer"><small>Instagram</small>@freedom_toci</a>
-</div></div></section></main><a id="to-top" href="#uvod" aria-label="Zpět nahoru" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a><footer><div class="foot"><span>© <span id="year"></span> FREEDOM_TOCI</span><span>VIDEO / EDIT / iPHONE PHOTOGRAPHY</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
+</div></div></section></main><a id="to-top" href="#uvod" aria-label="Zpět nahoru" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a><footer><div class="foot"><a href="#uvod"><img loading="lazy" src="FREEDOM_TOCI.png" width="1024" height="448" alt="FREEDOM_TOCI – Zpět nahoru"></a><span>© <span id="year"></span> FREEDOM_TOCI</span><span>VIDEO / EDIT / iPHONE PHOTOGRAPHY</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
 (function(){
  const hero=document.getElementById('uvod'), slides=hero.querySelectorAll('.hero-slide');
  const toggle=hero.querySelector('.motion'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
@@ -444,6 +463,7 @@ img.ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)s
  update();
 })();
 </script></body></html>
+
 
 
 
