@@ -274,6 +274,34 @@ body>header .brand img{height:60px}
  .signature{animation:ftWord .68s ease-out both}
  #uvod h1 em{animation-delay:.2s}
 }
+</style><style>
+#spoluprace{background:#101317;padding-block:clamp(44px,6vw,84px);border-block:1px solid #2c3034}
+#spoluprace .eyebrow{display:flex;align-items:center;gap:20px;letter-spacing:.19em}
+#spoluprace .eyebrow:after{content:'';flex:1;background:#383c40;height:1px}
+.project-layout{margin-top:30px;display:grid;grid-template-columns:1fr 48%;align-items:center;gap:6%}
+#spoluprace h2{font-size:clamp(34px,5.2vw,64px);letter-spacing:-.065em;line-height:1.04;margin:0 0 28px}
+#spoluprace h2 span{color:var(--accent);font-weight:900}
+#spoluprace h3{margin:0;font-size:clamp(21px,2vw,26px);letter-spacing:-.03em}
+#spoluprace p{font-size:clamp(16px,1.35vw,18px);line-height:1.6;color:#cbd1d7;margin:12px 0}
+#spoluprace a{display:inline-flex;align-items:center;gap:14px;min-height:48px;margin-top:8px;font-weight:bold;border-bottom:1px solid var(--accent)}
+#spoluprace a span{color:var(--accent);font-size:22px}
+#spoluprace a:hover{color:#ff915d}
+.project-play{position:relative;display:block;width:100%;aspect-ratio:1/1.05;overflow:hidden;padding:0;border:0;border-radius:6px;cursor:pointer;background:#17191b;color:white}
+.project-play img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 46%}
+.project-play span{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:14px;font:bold 16px Arial;padding:65px 24px 24px;background:linear-gradient(transparent,#030507ed)}
+.project-play b{display:grid;place-items:center;width:48px;height:48px;padding-left:3px;border-radius:50%;background:var(--accent);color:#090b0e}
+.project-play small{margin-left:auto;font:14px monospace}
+.project-play:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .project-play img{transition:transform .6s}
+ .project-play:hover img{transform:scale(1.04)}
+}
+@media(max-width:800px){
+ .project-layout{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:20px}
+ #spoluprace h2{font-size:clamp(31px,11vw,56px);margin-bottom:20px}
+ .project-play{aspect-ratio:1.1}
+ .project-play span{padding:60px 16px 16px;gap:10px}
+}
 </style></head><body><header><nav><a class="brand" href="#uvod"><img src="FREEDOM_TOCI.png" width="1024" height="448" alt="FREEDOM_TOCI – Úvod"></a><button id="toggle-nav" type="button" aria-expanded="false" aria-controls="main-links">Menu <span aria-hidden="true"></span></button><div class="links" id="main-links"><a href="#omne">O mně</a><a href="#tvorba">Tvorba</a><a href="#videa">Videa</a><a href="#kontakt">Kontakt</a></div></nav><div id="reading" aria-hidden="true"></div></header><main><div class="hero" id="uvod"><div class="hero-slides" aria-hidden="true"><div class="hero-slide active" data-photo="moto-42.webp" style="background-image:url('moto-42.webp');--focus:57%"></div>
 <div class="hero-slide" data-photo="ft-p27.jpg" style="--focus:18%"></div>
 <div class="hero-slide" data-photo="ft-p16.jpg" style="--focus:12%"></div>
@@ -283,6 +311,24 @@ body>header .brand img{height:60px}
 <p>Již několik let se také podílím na správě sociálních sítí 31. pluku radiační, chemické a biologické ochrany v Liberci, kde zachycuji výcvik i každodenní život vojáků.</p>
 <p>Každým projektem se snažím posouvat dál, učit se novým věcem a zachycovat okamžiky, které mají svůj příběh.</p>
 <p><strong>Dělám to především proto, že mě to baví.</strong></p></div></div></section>
+<section id="spoluprace" aria-labelledby="projekt-nazev">
+ <div class="wrap">
+  <div class="eyebrow">Projekty a spolupráce</div>
+  <div class="project-layout">
+   <div>
+    <h2 id="projekt-nazev"><span>MOTO</span>instructor</h2>
+    <h3>U začátků motoškoly</h3>
+    <p>Když se motoškola MOTOinstructor rozjížděla, pomáhal jsem ji představit veřejnosti prostřednictvím fotek a videí.</p>
+    <p>Chtěl jsem ukázat, jak výcvik vypadá zblízka. Zachytil jsem rozhovory s instruktory, trénink mezi kužely i společnou vyjížďku.</p>
+    <a href="https://motoinstructor.cz/" target="_blank" rel="noopener noreferrer">Navštívit web motoškoly <span aria-hidden="true">↗</span></a>
+   </div>
+   <button type="button" class="project-play" data-src="motoinstructor.mp4" data-name="MOTOinstructor" aria-label="Přehrát video z motoškoly MOTOinstructor" aria-haspopup="dialog">
+    <img src="moto-39.webp" loading="lazy" decoding="async" alt="Instruktorka při rozhovoru s jezdcem na cvičišti">
+    <span><b aria-hidden="true">▶</b> Přehrát video <small>01:08</small></span>
+   </button>
+  </div>
+ </div>
+</section>
 <section id="tvorba"><div class="wrap"><h2>Moje tvorba</h2><div class="topics"><a href="#galerie"><img decoding="async" loading="lazy" data-original="ft-p1.jpg" src="ft-p1.webp" alt=""><span>01</span><b>Motorky ↘</b></a><a href="#vojenske-portfolio"><img decoding="async" loading="lazy" data-original="ft-p10.jpg" src="ft-p10.webp" alt=""><span>02</span><b>Vojenské foto ↘</b></a><a href="#potapeni"><img decoding="async" loading="lazy" data-original="ft-p3.jpg" src="ft-p3.webp" alt=""><span>03</span><b>Potápění ↘</b></a><a href="#portrety"><img decoding="async" loading="lazy" data-original="ft-p27.jpg" src="ft-p27.webp" alt=""><span>04</span><b>Rodinné foto ↘</b></a><a href="#videa"><img loading="lazy" src="ft-nahled.jpg" alt=""><span>05</span><b>Videa ▶</b></a></div>
 <a class="jump all-work" href="#portfolio">Zobrazit celé portfolio ↓</a><div class="iphone"><div class="eyebrow">Fotografování</div><h2>Svět objektivem iPhonu.</h2><p>Fotím výhradně na iPhone. Baví mě hledat světlo a úhel, který i z obyčejné chvíle udělá zajímavou fotku.</p><a class="jump" href="#portrety">Portréty a rodinné fotky ↘</a></div>
 <div id="svatby" aria-labelledby="svatby-nazev" role="region">
@@ -356,14 +402,14 @@ for(const d of [movie,viewer]){
  d.querySelector('header button').onclick=()=>d.close();
  d.onclick=e=>{if(e.target===d)d.close()};
 }
-document.querySelectorAll('.film').forEach(button=>button.onclick=()=>{
+document.querySelectorAll('.film, .project-play').forEach(button=>button.onclick=()=>{
  const {src,name}=button.dataset;
  movie.classList.toggle('vertical',['ft-video-02.mp4','ft-video-03.mp4'].includes(src));
  movie.querySelector('header').firstChild.nodeValue=name;
  movie.setAttribute('aria-label',name);
  v.setAttribute('aria-label',name);
  if(v.getAttribute('src')!==src){
-   v.poster=button.querySelector('img').src;
+   v.poster=src==='motoinstructor.mp4'?'motoinstructor.jpg':button.querySelector('img').src;
    v.querySelector('a').href=src;
    v.src=src;
  }
@@ -463,6 +509,7 @@ img.ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)s
  update();
 })();
 </script></body></html>
+
 
 
 
